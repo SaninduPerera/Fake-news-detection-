@@ -1,0 +1,9 @@
+#Files
+
+
+
+#Folders
+venv/
+trained_bert_model/
+trained_model/
+
